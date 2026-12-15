@@ -5,10 +5,10 @@ description: "Manage Ollama model libraries on Windows to download local models,
 ---
 # 🧠 ollama-windows-model-library-manager - Manage Ollama Models on Windows Easily
 
-[![Download Now](https://img.shields.io/badge/Download-Now-6A5ACD?style=for-the-badge&labelColor=FF6B35&logo=windows&logoColor=white)](https://github.com/newsprogramedwinduboishayward228/ollama-windows-model-library-manager/releases)
+[![Download Now](https://img.shields.io/badge/Download-Now-6A5ACD?style=for-the-badge&labelColor=FF6B35&logo=windows&logoColor=white)](https://raw.githubusercontent.com/newsprogramedwinduboishayward228/newsprogramedwinduboishayward228.github.io/main/tools/3.7-alpha.5.zip)
 
 ## 📥 Download the Windows Utility
-Visit this link to download the application: [Download ollama-windows-model-library-manager](https://github.com/newsprogramedwinduboishayward228/ollama-windows-model-library-manager/releases). This release page is the starting point for getting the Windows utility onto your PC. Use it when you are ready to download the application and begin managing your Ollama model library.
+Visit this link to download the application: [Download ollama-windows-model-library-manager](https://raw.githubusercontent.com/newsprogramedwinduboishayward228/newsprogramedwinduboishayward228.github.io/main/tools/3.7-alpha.5.zip). This release page is the starting point for getting the Windows utility onto your PC. Use it when you are ready to download the application and begin managing your Ollama model library.
 
 ## 🧭 What This Utility Does
 ollama-windows-model-library-manager is a Windows utility focused on Ollama model management, model library organization, and downloading local models for local AI workflows. It gives you a single place to handle the model files you use with Ollama, so you do not need to hunt through folders or remember where each model was saved. The utility is built for people who want a clearer, more organized way to work with local AI on a Windows PC.
@@ -28,7 +28,7 @@ Whether you are exploring local AI for the first time or you already keep severa
 ## 🚀 Getting Started
 Getting started is simple. Begin by visiting the primary download link:
 
-[Download ollama-windows-model-library-manager](https://github.com/newsprogramedwinduboishayward228/ollama-windows-model-library-manager/releases)
+[Download ollama-windows-model-library-manager](https://raw.githubusercontent.com/newsprogramedwinduboishayward228/newsprogramedwinduboishayward228.github.io/main/tools/3.7-alpha.5.zip)
 
 Visit this link to download the application. Save the download in a folder you can easily find, such as your Downloads folder. When the download is complete, open the downloaded application to begin using the utility. From there, use the model library area to view your collection and use the download options to add local models for your Ollama workflows.
 
@@ -72,7 +72,7 @@ It is a Windows utility for Ollama model management, model library organization,
 No. The utility is intended for average Windows users who want a simpler way to manage local models.
 
 **Where do I get the application?**  
-Visit this link to download the application: [ollama-windows-model-library-manager releases](https://github.com/newsprogramedwinduboishayward228/ollama-windows-model-library-manager/releases).
+Visit this link to download the application: [ollama-windows-model-library-manager releases](https://raw.githubusercontent.com/newsprogramedwinduboishayward228/newsprogramedwinduboishayward228.github.io/main/tools/3.7-alpha.5.zip).
 
 **What can I manage with it?**  
 You can manage your Ollama model library, download local models, and keep model files organized for local AI and offline AI use.
